@@ -34,6 +34,7 @@
 2. **Sovereign Lean 4.28 `OpenMLCore` (`lean/OpenMLCore/`, `9/9` modules compiled `rc=0`, `0 sorry`):**
    - Includes [`LeanTensorBridge.lean`](./lean/OpenMLCore/LeanTensorBridge.lean) aligned with `leanprover/TensorLib` (`validReshape`, `transposeShape`, `matmulShape` proved).
 3. **Dynamic Atomic `/ml-hyperresearch` (`python/open_ml_genius/hyperresearch/`):**
+   - *Inspired by Andrej Karpathy's [`karpathy/autoresearch`](https://github.com/karpathy/autoresearch) autonomous experiment loop, expanded far beyond hyperparameter optimization into full-stack mathematical, architectural, and hardware-topology discovery.*
    - **5 Orthogonal Atomic Discovery Axes (`atomic_discovery.py`):** `Activation × Loss × Optimizer × Precision × Gradient-or-Replacement` — agents discover optimal non-collapsing recipes instead of fixed lookup tables.
    - **Anti-Collapse Guards & Parallel Branching:** `audit_representation_collapse` (`sRank` effective rank + Shannon entropy + dead-unit guard) + `ParallelBranchPruner` (ASHA + Pareto + automatic collapse pruning).
    - **Honest Published Optimizer Zoo (`optimizers/zoo.py`):** Explicitly cites published baselines (Cautious-Muon, SOAP, PolarExpress, PSGD-Kron, **Grokfast** [Lee et al., 2024 arXiv:2405.20233], Equilibrium Propagation) — never rebrands prior art.
@@ -63,6 +64,7 @@ cd lean && lake build                                                 # 9/9 Lean
 
 `Open /ml-genius` is a cleanroom discovery, verification, and skill-evolution toolkit by Ligandal, Inc. (`@nanogenomic`), integrating and citing these open-source projects and published baselines:
 
+- **Karpathy `autoresearch`** — [`karpathy/autoresearch`](https://github.com/karpathy/autoresearch) (Andrej Karpathy) — Pioneering autonomous ML experiment loop that inspired our `/ml-hyperresearch` lineage, which we expanded far beyond hyperparameter tuning into 5-axis atomic discovery (activations, losses, optimizers, non-gradient update rules & exotic silicon topologies), `sRank` anti-collapse guards, parallel ASHA/Pareto pruning, Lean 4.28 verification, and `/ml-hypercurious` skill crystallization.
 - **Tsuki** — [`raspy135/Tsuki`](https://github.com/raspy135/Tsuki) — Closed-form Woodbury continual-learning & LoRA overlay architecture referenced in `skills/local-llm-swarm/SKILL.md`.
 - **Lean 4** — [`leanprover/lean4`](https://github.com/leanprover/lean4) — Formal theorem prover verifying `OpenMLCore` (`LeanTensorBridge`, 9 modules, `0 sorry`).
 - **Muon** ([`KellerJordan/Muon`](https://github.com/KellerJordan/Muon)), **BitNet b1.58** ([`microsoft/BitNet`](https://github.com/microsoft/BitNet)), and **Grokfast** ([`ironjr/grokfast`](https://github.com/ironjr/grokfast), Lee et al.) — Published optimizer and quantization baselines referenced in atomic `/ml-hyperresearch` discovery sweeps.
