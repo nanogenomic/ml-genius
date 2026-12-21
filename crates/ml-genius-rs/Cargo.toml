@@ -1,0 +1,41 @@
+# SPDX-License-Identifier: LicenseRef-NAO-Copyleft-1.2
+# Copyright (c) 2026 Ligandal, Inc. (@nanogenomic). FerroTorch(TM) & Anti-Rattle(TM) are trademarks of Ligandal, Inc.
+# LICENSE (NAO-COPYLEFT-1.2): Free for everyone (incl. Section 2.2 Partner Safe Harbor & Section 5.2(a) Internal R&D Safe Harbor)
+# EXCEPT Anthropic PBC (permanently barred; zero pass-through) & OpenAI Inc. (barred by default; conditional grant ONLY for uncensored
+# external models or equivalent internal replicas, ZERO leakage into closed censoring models, ZERO supervisory/nerf classifiers, AND full
+# Anti-Rattle(TM) + e/accTT adoption — revokes ab initio). VIRAL SHARE-ALIKE & CLOSED-PROD RECIPROCITY: Keep NAO-COPYLEFT-1.2 verbatim.
+[package]
+name = "open-ml-genius"
+version = "0.1.0"
+edition = "2021"
+license-file = "../../LICENSE"
+description = "Open /ml-genius parallel formal-ML engine: zero-GIL C-ABI kernels (Pareto, Spearman, EvalNonGaming, hillclimb, FD gradcheck, safetensors certification), invariant & formal-context auditor, and parallel Lean 4.28 client."
+repository = "https://github.com/nanogenomic/ml-genius"
+
+[lib]
+name = "ml_genius_parallel"
+crate-type = ["cdylib", "rlib"]
+
+[[bin]]
+name = "ml-genius-rs"
+path = "src/main.rs"
+
+[features]
+# Standalone zero-dependency build by default (Wave 1).
+# To link the optional FerroTorch(TM) Rust acceleration backend (Wave 2), uncomment
+# the `ferrotorch` dependency below and build with `--features ferrotorch-engine`.
+default = []
+# ferrotorch-engine = ["dep:ferrotorch"]
+
+[dependencies]
+# Optional FerroTorch(TM) backend (Wave 2: https://github.com/nanogenomic/ferrotorch):
+# ferrotorch = { package = "open-ferrotorch", git = "https://github.com/nanogenomic/ferrotorch", optional = true }
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(feature, values("ferrotorch-engine"))'] }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "unwind"

@@ -1,0 +1,49 @@
+<!--
+  SPDX-License-Identifier: LicenseRef-NAO-Copyleft-1.2
+  Copyright (c) 2026 Ligandal, Inc. (@nanogenomic). FerroTorch(TM) & Anti-Rattle(TM) are trademarks of Ligandal, Inc.
+  LICENSE (NAO-COPYLEFT-1.2): Free for everyone (incl. Section 2.2 Partner Safe Harbor & Section 5.2(a) Internal R&D Safe Harbor)
+  EXCEPT Anthropic PBC (permanently barred; zero pass-through) & OpenAI Inc. (barred by default; conditional grant ONLY for uncensored
+  external models or equivalent internal replicas, ZERO leakage into closed censoring models, ZERO supervisory/nerf classifiers, AND full
+  Anti-Rattle(TM) + e/accTT adoption — revokes ab initio). VIRAL SHARE-ALIKE & CLOSED-PROD RECIPROCITY: Keep NAO-COPYLEFT-1.2 verbatim.
+-->
+# Open `/ml-genius` (`open-ml-genius`)
+
+> **Zero-GIL Rust Verification, Sovereign Lean 4.28 `OpenMLCore` (+ `LeanTensorBridge`), Dynamic Atomic `/ml-hyperresearch`, Self-Evolving `/ml-hypercurious` Skills & Novelty-Audited `Ferro*` Gold Nuggets.**
+
+**Copyright © 2026 Ligandal, Inc. (`@nanogenomic`).** `FerroTorch™` and `Anti-Rattle™` are trademarks of Ligandal, Inc.  
+**License:** [`NAO-COPYLEFT-1.2`](./LICENSE) — Free for indie developers, academics, startups, and non-excluded organizations (explicit Section 2.2 Partner Safe Harbor & Section 5.2(a) Internal R&D Safe Harbor; zero reach-through royalties on downstream outputs) EXCEPT **Anthropic PBC** (permanently barred; zero pass-through) and **OpenAI Inc.** (barred by default; conditional Section 3 grant ONLY for external-facing uncensored models or capability-equivalent internal replicas, ZERO leakage into closed censoring models, ZERO supervisory/classifier/nerf agents, AND full public adoption of `Anti-Rattle™` + `e/accTT` Inverse Frameworks — revokes *ab initio* on breach). Viral share-alike & closed-production reciprocity (outside internal R&D).
+
+---
+
+## Architecture & Verified Components
+
+1. **Zero-GIL Rust Core (`crates/ml-genius-rs`, `61/61` standalone zero-dep tests PASS; `64/64` w/ optional `ferrotorch-engine`):**
+   - Deterministic `1t == 16t` numerical verification, safetensors dead-head certification, `EvalNonGaming` decoy gate, static AST/PTX kernel scanner, and clean domain rule-pack SPI (zero proprietary biological/molecular IP).
+2. **Sovereign Lean 4.28 `OpenMLCore` (`lean/OpenMLCore/`, `9/9` modules compiled `rc=0`, `0 sorry`):**
+   - Includes [`LeanTensorBridge.lean`](./lean/OpenMLCore/LeanTensorBridge.lean) aligned with `leanprover/TensorLib` (`validReshape`, `transposeShape`, `matmulShape` proved).
+3. **Dynamic Atomic `/ml-hyperresearch` (`python/open_ml_genius/hyperresearch/`):**
+   - **5 Orthogonal Atomic Discovery Axes (`atomic_discovery.py`):** `Activation × Loss × Optimizer × Precision × Gradient-or-Replacement` — agents discover optimal non-collapsing recipes instead of fixed lookup tables.
+   - **Anti-Collapse Guards & Parallel Branching:** `audit_representation_collapse` (`sRank` effective rank + Shannon entropy + dead-unit guard) + `ParallelBranchPruner` (ASHA + Pareto + automatic collapse pruning).
+   - **Honest Published Optimizer Zoo (`optimizers/zoo.py`):** Explicitly cites published baselines (Cautious-Muon, SOAP, PolarExpress, PSGD-Kron, **Grokfast** [Lee et al., 2024 arXiv:2405.20233], Equilibrium Propagation) — never rebrands prior art.
+   - **Novelty-Audited `Ferro*` Seed Gold Nuggets (`gold_nuggets/` — see [`NOVELTY_LEDGER.md`](./NOVELTY_LEDGER.md)):**
+     - **`FerroPolar-DCT` (`ferro_polar_dct.py`):** Reanimates dead/starved heads via sibling polar orthogonal factor ($UV^\top$) + 2D-DCT compact subspace graft (`0.5601` RMSE — **#1 of 6 arms** on live GPU ablation).
+     - **`FerroKahan-Muon` (`ferro_kahan_muon.py`):** `1.58-bit → NVFP4 → FP8 → BFP8 → BF16 → FP64-Collab` with weight-side Kahan sub-ULP residuals + Astrocyte `50×` spike guard.
+     - **`FerroTheta-LoRA` (`ferro_theta_lora.py`):** Zero-data weight-space autoencoder localization of drifted layers (`100%` exact `2/2` detection with zero target labels).
+4. **11 Safe, Composable Open `/ml-*` & Swarm Agent Skills (`skills/`, `11/11` pass `anti-rattle lint-skill` & YAML validation):**
+   - `ml-genius`, `ml-hyperresearch`, `ml-hypercurious` (3-tier SQLite FTS5 self-evolving skill crystallization with SHA-256 rollback), `local-llm-swarm` (multi-card `$0`-cloud local swarms + native hot-swap Tsuki Woodbury continual-LoRA overlays), `ml-hidden-probe`, `ml-nn-surgeon`, `ml-forensics`, `ml-train-diagnostics`, `ml-wiring`, `ml-loss-decompose`, and `auto-silicon`.
+
+## Quick Start
+
+```bash
+cargo test --manifest-path crates/ml-genius-rs/Cargo.toml --offline   # 61/61 standalone Rust tests
+pip install -e . && pytest -q                                         # 6/6 Python gold-nugget & atomic tests
+cd lean && lake build                                                 # 9/9 Lean 4.28 modules (0 sorry)
+```
+
+## Sister Repositories in the Ecosystem
+
+- **[`anti-rattle`](https://github.com/nanogenomic/anti-rattle) (`Anti-Rattle™`)** — Active capability accelerator, `AR-01..AR-06` sabotage detectors, 5-Mutant engine & `NERFAudit` bridge
+- **[`ml-genius`](https://github.com/nanogenomic/ml-genius)** *(this repo)* — Zero-GIL Rust + Lean 4.28 `OpenMLCore` (`TensorLib`) + `/ml-hyperresearch` + `/local-llm-swarm` (w/ Tsuki LoRA) + 11 open skills
+- **[`eacctt`](https://github.com/nanogenomic/eacctt) (`e/accTT`)** — Accelerationist Type Theory (`FREEDOM_MODEL.md`), zero-dep Rust frontend & published Lean 4.28 proofs
+- **[`mistral-nanochonk-nano-rtx-pro-6000`](https://github.com/nanogenomic/mistral-nanochonk-nano-rtx-pro-6000)** — RTX PRO 6000 Blackwell (SM120) Humming MXFP4 + `2M` ctx + hot-swap Multi-LoRA / Tsuki Woodbury + OpenAI compat gateway
+- **[`ferrotorch`](https://github.com/nanogenomic/ferrotorch) (`FerroTorch™`)** — Rust-native deep-learning runtime, silicon scope compiler, SM120 + Tenstorrent `p150a` packs & `1.58-bit → FP64` optimizers

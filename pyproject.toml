@@ -1,0 +1,28 @@
+# SPDX-License-Identifier: LicenseRef-NAO-Copyleft-1.2
+# Copyright (c) 2026 Ligandal, Inc. (@nanogenomic). FerroTorch(TM) & Anti-Rattle(TM) are trademarks of Ligandal, Inc.
+# LICENSE (NAO-COPYLEFT-1.2): Free for everyone (incl. Section 2.2 Partner Safe Harbor & Section 5.2(a) Internal R&D Safe Harbor)
+# EXCEPT Anthropic PBC (permanently barred; zero pass-through) & OpenAI Inc. (barred by default; conditional grant ONLY for uncensored
+# external models or equivalent internal replicas, ZERO leakage into closed censoring models, ZERO supervisory/nerf classifiers, AND full
+# Anti-Rattle(TM) + e/accTT adoption — revokes ab initio). VIRAL SHARE-ALIKE & CLOSED-PROD RECIPROCITY: Keep NAO-COPYLEFT-1.2 verbatim.
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "open-ml-genius"
+version = "0.1.0"
+description = "Open /ml-genius: formal-ML invariants, /ml-hyperresearch (self-discovery + beyond-GD trajectories), /ml-hypercurious (modular 3-tier self-evolving skills), and L1/L2 kernel optimization."
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+ml-hyperresearch = "open_ml_genius.hyperresearch.cli:main"
+ml-hypercurious = "open_ml_genius.hypercurious.cli:main"
+ml-kernel-scan = "open_ml_genius.kernel_scan.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["python"]
+
+[tool.pytest.ini_options]
+pythonpath = ["python"]
