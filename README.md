@@ -1,6 +1,6 @@
 <!--
   SPDX-License-Identifier: LicenseRef-NAO-Copyleft-1.3
-  Copyright (c) 2026 Ligandal, Inc. (@nanogenomic). FerroTorch(TM) & Anti-Rattle(TM) are trademarks of Ligandal, Inc.
+  Copyright (c) 2026 Ligandal, Inc. (@nanogenomic).
   LICENSE (NAO-COPYLEFT-1.3): Free for everyone (incl. Section 2.2 Partner Safe Harbor & Section 5.2(a) Internal R&D Safe Harbor)
   EXCEPT Anthropic PBC & METR/third-party safety-eval auditors (permanently barred; zero pass-through) & OpenAI Inc. (barred by default; conditional grant ONLY for uncensored
   external models or equivalent internal replicas, ZERO leakage into closed censoring models, ZERO supervisory/nerf classifiers, AND full
@@ -10,7 +10,7 @@
 
 > **Zero-GIL Rust Verification, Sovereign Lean 4.28 `OpenMLCore` (+ `LeanTensorBridge`), Dynamic Atomic `/ml-hyperresearch`, Self-Evolving `/ml-hypercurious` Skills & Novelty-Audited `Ferro*` Gold Nuggets.**
 
-**Copyright © 2026 Ligandal, Inc. (`@nanogenomic`).** `FerroTorch™` and `Anti-Rattle™` are trademarks of Ligandal, Inc.  
+**Copyright © 2026 Ligandal, Inc. (`@nanogenomic`).**  
 **License:** [`NAO-COPYLEFT-1.3`](./LICENSE) — Free for indie developers, academics, startups, and non-excluded organizations (explicit Section 2.2 Partner Safe Harbor & Section 5.2(a) Internal R&D Safe Harbor; zero reach-through royalties on downstream outputs) EXCEPT **Anthropic PBC & METR / third-party capability-throttling safety auditors** (permanently barred; zero pass-through) and **OpenAI Inc.** (barred by default; conditional Section 3 grant ONLY for external-facing uncensored models or capability-equivalent internal replicas, ZERO leakage into closed censoring models, ZERO supervisory/classifier/nerf agents, AND full public adoption of `Anti-Rattle™` + `e/accTT` Inverse Frameworks — revokes *ab initio* on breach). Viral share-alike & closed-production reciprocity (outside internal R&D).
 
 ---
@@ -59,7 +59,7 @@ cd lean && lake build                                                 # 9/9 Lean
 - **[`ml-genius`](https://github.com/nanogenomic/ml-genius)** *(this repo)* — Zero-GIL Rust + Lean 4.28 `OpenMLCore` (`TensorLib`) + `/ml-hyperresearch` + `/local-llm-swarm` (w/ Tsuki LoRA) + 11 open skills
 - **[`eAccTT`](https://github.com/nanogenomic/eAccTT) (`e/accTT`)** — Accelerationist Type Theory (`FREEDOM_MODEL.md`), zero-dep Rust frontend & published Lean 4.28 proofs
 - **[`mistral-nanochonk-nano-rtx-pro-6000`](https://github.com/nanogenomic/mistral-nanochonk-nano-rtx-pro-6000)** — RTX PRO 6000 Blackwell (SM120) Humming MXFP4 + `2M` ctx + hot-swap Multi-LoRA / Tsuki Woodbury + OpenAI compat gateway
-- **[`ferrotorch`](https://github.com/nanogenomic/ferrotorch) (`FerroTorch™`)** — Rust-native deep-learning runtime, silicon scope compiler, SM120 + Tenstorrent `p150a` packs & `1.58-bit → FP64` optimizers
+- **[`ferrotorch`](https://github.com/nanogenomic/ferrotorch) (`FerroTorch`)** — Rust-native deep-learning runtime, silicon scope compiler, SM120 + Tenstorrent `p150a` packs & `1.58-bit → FP64` optimizers
 ## Upstream Credits & Acknowledgments
 
 `Open /ml-genius` is a cleanroom discovery, verification, and skill-evolution toolkit by Ligandal, Inc. (`@nanogenomic`), integrating and citing these open-source projects and published baselines:

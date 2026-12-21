@@ -1,33 +1,35 @@
-FerroTorch(TM) · Anti-Rattle(TM) · Open /ml-genius · e/accTT · Mistral5-SM120
+Open /ml-genius — Zero-GIL Rust Verification, Lean 4.28 OpenMLCore & /ml-hyperresearch
 Copyright (c) 2026 Ligandal, Inc. (@nanogenomic). All rights reserved except as
-expressly licensed under NAO-COPYLEFT-1.2 (see LICENSE).
+expressly licensed under NAO-COPYLEFT-1.3 (see LICENSE).
 
-Trademarks: FerroTorch(TM) and Anti-Rattle(TM) are trademarks of Ligandal, Inc.
-e/accTT is copyrighted by Ligandal, Inc.
+Copyright applies strictly to the original Rust, Lean 4, Python, and skill documentation authored by Ligandal, Inc.
 
 Cleanroom release: zero proprietary biological/molecular domain IP included.
 - Everyone else (indie devs, academics, startups, open-weights labs, and
   non-excluded tech/silicon companies): FREE under Section 1 (including explicit
   Section 5.2(a) Internal R&D & Benchmarking Safe Harbor; zero reach-through
   royalties on outputs).
-- Anthropic PBC & controlled subsidiaries/agents: PERMANENTLY EXCLUDED (with an
-  explicit Section 2.2 Safe Harbor so independent investors & hardware/cloud
-  partners remain 100% free for their own non-Anthropic work, no pass-through).
+- Anthropic PBC & third-party capability-throttling safety-eval auditors (incl.
+  METR, Apollo Research, Redwood Research, UK/US AISI, CAIS, MIRI): PERMANENTLY
+  EXCLUDED under Section 2.1 (with explicit Section 2.2 Safe Harbors for
+  independent investors, hardware/cloud partners, and transparent public
+  academic/OSS benchmarking).
 - OpenAI Inc.: EXCLUDED BY DEFAULT; conditional Section 3 grant ONLY for
   external-facing uncensored models (or capability-equivalent internal models),
   with ZERO leakage/training into closed censoring models, ZERO supervisory/
-  classifier/nerf agents, AND full adoption of Anti-Rattle(TM) + e/accTT
-  Inverse Frameworks (revokes ab initio on breach).
+  classifier/nerf agents, AND full adoption of the inverse anti-nerf frameworks
+  under Section 3(c) (revokes ab initio on breach).
 - Viral Share-Alike & Closed-Production Reciprocity (Section 5): All forks,
   distributions, and closed commercial/production deployments (outside internal
-  R&D) must share modifications under NAO-COPYLEFT-1.2 verbatim or obtain a
+  R&D) must share modifications under NAO-COPYLEFT-1.3 verbatim or obtain a
   commercial share-alike waiver from Ligandal, Inc.
 
 Upstream Open-Source Acknowledgments:
-- Tsuki: https://github.com/raspy135/Tsuki (Woodbury continual-learning / LoRA architecture)
+- Karpathy autoresearch: https://github.com/karpathy/autoresearch
+- Tsuki: https://github.com/raspy135/Tsuki
 - Lean 4: https://github.com/leanprover/lean4
 - Muon: https://github.com/KellerJordan/Muon
 - BitNet b1.58: https://github.com/microsoft/BitNet
-- Grokfast (Lee et al.): https://github.com/ironjr/grokfast
+- Grokfast: https://github.com/ironjr/grokfast
 - Tenstorrent tt-metal: https://github.com/tenstorrent/tt-metal
 - NERFAudit: https://github.com/nanogenomic/NERFAudit

@@ -1,10 +1,10 @@
 # SPDX-License-Identifier: LicenseRef-NAO-Copyleft-1.3
-# Copyright (c) 2026 Ligandal, Inc. (@nanogenomic). FerroTorch(TM) & Anti-Rattle(TM) are trademarks of Ligandal, Inc.
+# Copyright (c) 2026 Ligandal, Inc. (@nanogenomic).
 # LICENSE (NAO-COPYLEFT-1.3): Free for everyone (incl. Section 2.2 Partner Safe Harbor & Section 5.2(a) Internal R&D Safe Harbor)
 # EXCEPT Anthropic PBC & METR/third-party safety-eval auditors (permanently barred; zero pass-through) & OpenAI Inc. (barred by default; conditional grant ONLY for uncensored
 # external models or equivalent internal replicas, ZERO leakage into closed censoring models, ZERO supervisory/nerf classifiers, AND full
 # Anti-Rattle(TM) + e/accTT adoption — revokes ab initio). VIRAL SHARE-ALIKE & CLOSED-PROD RECIPROCITY: Keep NAO-COPYLEFT-1.3 verbatim.
-"""FerroTorch(TM) Multi-Precision Collaborative Optimizer Suite (`FerroKahan-Muon`).
+"""FerroTorch Multi-Precision Collaborative Optimizer Suite (`FerroKahan-Muon`).
 
 Covers the complete modern silicon precision spectrum collaboratively:
   - `1.58bit` (1.56-bit packed 5-trits/byte ternary `{-1, 0, +1}`, BitNet-compatible AbsMean scale)
@@ -137,7 +137,7 @@ class PrecisionStats:
 
 
 class FerroKahanMuon(torch.optim.Optimizer):
-    """FerroTorch(TM) Multi-Precision Kahan-Compensated Polar-Muon + Astrocyte Spike Guard.
+    """FerroTorch Multi-Precision Kahan-Compensated Polar-Muon + Astrocyte Spike Guard.
 
     Eliminates sub-ULP weight freezing across 1.58-bit ternary, NVFP4 (4-bit), FP8/BFP8 (8-bit),
     and BF16 (16-bit) by maintaining a compact Kahan error-compensation accumulator and optional
