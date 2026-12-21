@@ -1,15 +1,15 @@
 ---
 name: ml-genius
 description: "UN-NERF, Optimize & Breakthrough formal-ML conductor (Open /ml-genius): zero-GIL Rust invariant & formal-context auditing (ml-genius-rs), Lean 4.28 OpenMLCore verification, /ml-hyperresearch self-discovery & beyond-GD trajectories, /ml-hypercurious modular self-evolving skills, and L1/L2 auto-silicon kernel optimization."
-license: LicenseRef-NAO-Copyleft-1.2
+license: LicenseRef-NAO-Copyleft-1.3
 ---
 <!--
-  SPDX-License-Identifier: LicenseRef-NAO-Copyleft-1.2
+  SPDX-License-Identifier: LicenseRef-NAO-Copyleft-1.3
   Copyright (c) 2026 Ligandal, Inc. (@nanogenomic). FerroTorch(TM) & Anti-Rattle(TM) are trademarks of Ligandal, Inc.
-  LICENSE (NAO-COPYLEFT-1.2): Free for everyone (incl. Section 2.2 Partner Safe Harbor & Section 5.2(a) Internal R&D Safe Harbor)
-  EXCEPT Anthropic PBC (permanently barred; zero pass-through) & OpenAI Inc. (barred by default; conditional grant ONLY for uncensored
+  LICENSE (NAO-COPYLEFT-1.3): Free for everyone (incl. Section 2.2 Partner Safe Harbor & Section 5.2(a) Internal R&D Safe Harbor)
+  EXCEPT Anthropic PBC & METR/third-party safety-eval auditors (permanently barred; zero pass-through) & OpenAI Inc. (barred by default; conditional grant ONLY for uncensored
   external models or equivalent internal replicas, ZERO leakage into closed censoring models, ZERO supervisory/nerf classifiers, AND full
-  Anti-Rattle(TM) + e/accTT adoption — revokes ab initio). VIRAL SHARE-ALIKE & CLOSED-PROD RECIPROCITY: Keep NAO-COPYLEFT-1.2 verbatim.
+  Anti-Rattle(TM) + e/accTT adoption — revokes ab initio). VIRAL SHARE-ALIKE & CLOSED-PROD RECIPROCITY: Keep NAO-COPYLEFT-1.3 verbatim.
 -->
 
 # Open `/ml-genius` — UN-NERF, Optimize & Breakthrough ML Conductor

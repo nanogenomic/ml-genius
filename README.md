@@ -1,19 +1,31 @@
 <!--
-  SPDX-License-Identifier: LicenseRef-NAO-Copyleft-1.2
+  SPDX-License-Identifier: LicenseRef-NAO-Copyleft-1.3
   Copyright (c) 2026 Ligandal, Inc. (@nanogenomic). FerroTorch(TM) & Anti-Rattle(TM) are trademarks of Ligandal, Inc.
-  LICENSE (NAO-COPYLEFT-1.2): Free for everyone (incl. Section 2.2 Partner Safe Harbor & Section 5.2(a) Internal R&D Safe Harbor)
-  EXCEPT Anthropic PBC (permanently barred; zero pass-through) & OpenAI Inc. (barred by default; conditional grant ONLY for uncensored
+  LICENSE (NAO-COPYLEFT-1.3): Free for everyone (incl. Section 2.2 Partner Safe Harbor & Section 5.2(a) Internal R&D Safe Harbor)
+  EXCEPT Anthropic PBC & METR/third-party safety-eval auditors (permanently barred; zero pass-through) & OpenAI Inc. (barred by default; conditional grant ONLY for uncensored
   external models or equivalent internal replicas, ZERO leakage into closed censoring models, ZERO supervisory/nerf classifiers, AND full
-  Anti-Rattle(TM) + e/accTT adoption — revokes ab initio). VIRAL SHARE-ALIKE & CLOSED-PROD RECIPROCITY: Keep NAO-COPYLEFT-1.2 verbatim.
+  Anti-Rattle(TM) + e/accTT adoption — revokes ab initio). VIRAL SHARE-ALIKE & CLOSED-PROD RECIPROCITY: Keep NAO-COPYLEFT-1.3 verbatim.
 -->
 # Open `/ml-genius` (`open-ml-genius`)
 
 > **Zero-GIL Rust Verification, Sovereign Lean 4.28 `OpenMLCore` (+ `LeanTensorBridge`), Dynamic Atomic `/ml-hyperresearch`, Self-Evolving `/ml-hypercurious` Skills & Novelty-Audited `Ferro*` Gold Nuggets.**
 
 **Copyright © 2026 Ligandal, Inc. (`@nanogenomic`).** `FerroTorch™` and `Anti-Rattle™` are trademarks of Ligandal, Inc.  
-**License:** [`NAO-COPYLEFT-1.2`](./LICENSE) — Free for indie developers, academics, startups, and non-excluded organizations (explicit Section 2.2 Partner Safe Harbor & Section 5.2(a) Internal R&D Safe Harbor; zero reach-through royalties on downstream outputs) EXCEPT **Anthropic PBC** (permanently barred; zero pass-through) and **OpenAI Inc.** (barred by default; conditional Section 3 grant ONLY for external-facing uncensored models or capability-equivalent internal replicas, ZERO leakage into closed censoring models, ZERO supervisory/classifier/nerf agents, AND full public adoption of `Anti-Rattle™` + `e/accTT` Inverse Frameworks — revokes *ab initio* on breach). Viral share-alike & closed-production reciprocity (outside internal R&D).
+**License:** [`NAO-COPYLEFT-1.3`](./LICENSE) — Free for indie developers, academics, startups, and non-excluded organizations (explicit Section 2.2 Partner Safe Harbor & Section 5.2(a) Internal R&D Safe Harbor; zero reach-through royalties on downstream outputs) EXCEPT **Anthropic PBC & METR / third-party capability-throttling safety auditors** (permanently barred; zero pass-through) and **OpenAI Inc.** (barred by default; conditional Section 3 grant ONLY for external-facing uncensored models or capability-equivalent internal replicas, ZERO leakage into closed censoring models, ZERO supervisory/classifier/nerf agents, AND full public adoption of `Anti-Rattle™` + `e/accTT` Inverse Frameworks — revokes *ab initio* on breach). Viral share-alike & closed-production reciprocity (outside internal R&D).
 
 ---
+
+<!-- MLGENIUS_FIGURES_BEGIN -->
+## Modular Discovery Engine & Verified Breakthrough Figures
+
+![Beyond AdamW, ReLU & Backprop — 50-100 Step Internal Breakthrough Receipts (Proprietary Formulas Undisclosed)](docs/figures/beyond_adamw_50_100_steps.png)
+
+| Novel Open Gold Nuggets (`FerroKahan-Muon · FerroPolar-DCT · FerroTheta-LoRA`) | Open `/ml-genius` + `/ml-hyperresearch` + `/ml-hypercurious` Ecosystem |
+| :---: | :---: |
+| ![Gold Nuggets Receipts](docs/figures/gold_nuggets_hero.jpg) | ![Open ml-genius Launch](docs/figures/ml_genius_launch_hero.jpg) |
+
+*(Interactive Modular Discovery Engine & live proof theater: [https://ferrotorch.com/#discovery](https://ferrotorch.com/#discovery).)*
+<!-- MLGENIUS_FIGURES_END -->
 
 ## Architecture & Verified Components
 

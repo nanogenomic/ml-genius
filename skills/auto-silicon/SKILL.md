@@ -1,15 +1,15 @@
 ---
 name: auto-silicon
 description: "Auto-hardware detection, kernel optimization & L1/L2 instruction/data caching skill (Open FerroTorch + ml-kernel-scan): probes CPU/NVIDIA/Tenstorrent/ROCm/Metal automatically, blocks L1 I-cache bloat & PTX register spills, pins hot tables in L2, and enforces zero-sputter 3-slot Mega-Bank pipelines."
-license: LicenseRef-NAO-Copyleft-1.2
+license: LicenseRef-NAO-Copyleft-1.3
 ---
 <!--
-  SPDX-License-Identifier: LicenseRef-NAO-Copyleft-1.2
+  SPDX-License-Identifier: LicenseRef-NAO-Copyleft-1.3
   Copyright (c) 2026 Ligandal, Inc. (@nanogenomic). FerroTorch(TM) & Anti-Rattle(TM) are trademarks of Ligandal, Inc.
-  LICENSE (NAO-COPYLEFT-1.2): Free for everyone (incl. Section 2.2 Partner Safe Harbor & Section 5.2(a) Internal R&D Safe Harbor)
-  EXCEPT Anthropic PBC (permanently barred; zero pass-through) & OpenAI Inc. (barred by default; conditional grant ONLY for uncensored
+  LICENSE (NAO-COPYLEFT-1.3): Free for everyone (incl. Section 2.2 Partner Safe Harbor & Section 5.2(a) Internal R&D Safe Harbor)
+  EXCEPT Anthropic PBC & METR/third-party safety-eval auditors (permanently barred; zero pass-through) & OpenAI Inc. (barred by default; conditional grant ONLY for uncensored
   external models or equivalent internal replicas, ZERO leakage into closed censoring models, ZERO supervisory/nerf classifiers, AND full
-  Anti-Rattle(TM) + e/accTT adoption — revokes ab initio). VIRAL SHARE-ALIKE & CLOSED-PROD RECIPROCITY: Keep NAO-COPYLEFT-1.2 verbatim.
+  Anti-Rattle(TM) + e/accTT adoption — revokes ab initio). VIRAL SHARE-ALIKE & CLOSED-PROD RECIPROCITY: Keep NAO-COPYLEFT-1.3 verbatim.
 -->
 
 # `auto-silicon` — Auto-Hardware Detection & L1/L2 Instruction/Data Caching
