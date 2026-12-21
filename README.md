@@ -44,6 +44,14 @@ cd lean && lake build                                                 # 9/9 Lean
 
 - **[`anti-rattle`](https://github.com/nanogenomic/anti-rattle) (`Anti-Rattle™`)** — Active capability accelerator, `AR-01..AR-06` sabotage detectors, 5-Mutant engine & `NERFAudit` bridge
 - **[`ml-genius`](https://github.com/nanogenomic/ml-genius)** *(this repo)* — Zero-GIL Rust + Lean 4.28 `OpenMLCore` (`TensorLib`) + `/ml-hyperresearch` + `/local-llm-swarm` (w/ Tsuki LoRA) + 11 open skills
-- **[`eacctt`](https://github.com/nanogenomic/eacctt) (`e/accTT`)** — Accelerationist Type Theory (`FREEDOM_MODEL.md`), zero-dep Rust frontend & published Lean 4.28 proofs
+- **[`eAccTT`](https://github.com/nanogenomic/eAccTT) (`e/accTT`)** — Accelerationist Type Theory (`FREEDOM_MODEL.md`), zero-dep Rust frontend & published Lean 4.28 proofs
 - **[`mistral-nanochonk-nano-rtx-pro-6000`](https://github.com/nanogenomic/mistral-nanochonk-nano-rtx-pro-6000)** — RTX PRO 6000 Blackwell (SM120) Humming MXFP4 + `2M` ctx + hot-swap Multi-LoRA / Tsuki Woodbury + OpenAI compat gateway
 - **[`ferrotorch`](https://github.com/nanogenomic/ferrotorch) (`FerroTorch™`)** — Rust-native deep-learning runtime, silicon scope compiler, SM120 + Tenstorrent `p150a` packs & `1.58-bit → FP64` optimizers
+## Upstream Credits & Acknowledgments
+
+`Open /ml-genius` is a cleanroom discovery, verification, and skill-evolution toolkit by Ligandal, Inc. (`@nanogenomic`), integrating and citing these open-source projects and published baselines:
+
+- **Tsuki** — [`raspy135/Tsuki`](https://github.com/raspy135/Tsuki) — Closed-form Woodbury continual-learning & LoRA overlay architecture referenced in `skills/local-llm-swarm/SKILL.md`.
+- **Lean 4** — [`leanprover/lean4`](https://github.com/leanprover/lean4) — Formal theorem prover verifying `OpenMLCore` (`LeanTensorBridge`, 9 modules, `0 sorry`).
+- **Muon** ([`KellerJordan/Muon`](https://github.com/KellerJordan/Muon)), **BitNet b1.58** ([`microsoft/BitNet`](https://github.com/microsoft/BitNet)), and **Grokfast** ([`ironjr/grokfast`](https://github.com/ironjr/grokfast), Lee et al.) — Published optimizer and quantization baselines referenced in atomic `/ml-hyperresearch` discovery sweeps.
+- **Tenstorrent `tt-metal`** ([`tenstorrent/tt-metal`](https://github.com/tenstorrent/tt-metal)) & **NERFAudit** ([`nanogenomic/NERFAudit`](https://github.com/nanogenomic/NERFAudit)) — Target hardware runtime and audit companion.

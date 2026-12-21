@@ -22,3 +22,12 @@ Cleanroom release: zero proprietary biological/molecular domain IP included.
   distributions, and closed commercial/production deployments (outside internal
   R&D) must share modifications under NAO-COPYLEFT-1.2 verbatim or obtain a
   commercial share-alike waiver from Ligandal, Inc.
+
+Upstream Open-Source Acknowledgments:
+- Tsuki: https://github.com/raspy135/Tsuki (Woodbury continual-learning / LoRA architecture)
+- Lean 4: https://github.com/leanprover/lean4
+- Muon: https://github.com/KellerJordan/Muon
+- BitNet b1.58: https://github.com/microsoft/BitNet
+- Grokfast (Lee et al.): https://github.com/ironjr/grokfast
+- Tenstorrent tt-metal: https://github.com/tenstorrent/tt-metal
+- NERFAudit: https://github.com/nanogenomic/NERFAudit
